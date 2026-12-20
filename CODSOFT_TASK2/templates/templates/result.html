@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Deduplication Results</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <h1>Deduplication Completed!</h1>
+
+    <h2>Results</h2>
+
+    <p>Original Records: {{ original }}</p>
+
+    <p>Duplicate Records Removed: {{ duplicates }}</p>
+
+    <p>Unique Records: {{ unique }}</p>
+
+    <a href="/download">
+        <button>Download Cleaned CSV</button>
+    </a>
+
+    <br><br>
+
+    <a href="/">Upload Another File</a>
+
+</body>
+</html>
